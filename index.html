@@ -2,203 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#08101c">
-  <meta name="description" content="Siu Hing Lui is an Information Engineering undergraduate at The Chinese University of Hong Kong working on medical robotics.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Siu Hing Lui — Medical Robotics</title>
-  <link rel="preload" as="image" href="assets/dawn.webp">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/main.css">
-  <link rel="stylesheet" href="assets/research.css">
-  <script src="assets/main.js" defer></script>
-  <script src="assets/research.js" defer></script>
+  <link rel="canonical" href="https://siuhinglui.github.io/">
+  <script>
+    window.location.replace("https://siuhinglui.github.io/" + window.location.search + window.location.hash);
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://siuhinglui.github.io/">
+  </noscript>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #08101c; color: #f5f7fa; font: 1rem/1.6 system-ui, sans-serif; }
+    p { padding: 1.5rem; text-align: center; }
+    a { color: inherit; text-underline-offset: .2em; }
+  </style>
 </head>
 <body>
-  <a class="skip" href="#research">Skip to research</a>
-  <header id="top">
-    <div class="landscape" aria-hidden="true">
-      <img class="scene current" src="assets/dawn.webp" fetchpriority="high" alt="">
-      <img class="scene" src="assets/summit.webp" fetchpriority="low" alt="">
-      <img class="scene" src="assets/night.webp" fetchpriority="low" alt="">
-    </div>
-    <nav class="shell" aria-label="Main">
-      <a class="brand" href="#top" aria-label="Siu Hing Lui home"><img src="assets/mark.svg" width="74" height="30" alt="SHL"></a>
-      <div class="navlinks">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#experience">Experience</a>
-        <a href="#beyond">Beyond the lab</a>
-      </div>
-    </nav>
-    <div class="intro shell">
-      <div class="eyebrow">Information Engineering <span></span> CUHK</div>
-      <h1>Siu Hing Lui</h1>
-      <p>I work in medical robotics at The&nbsp;Chinese University of Hong Kong.</p>
-      <div class="actions">
-        <a class="primary" href="#research">View research <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
-        <a class="secondary" href="#about">About me <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
-      </div>
-    </div>
-    <div class="scene-bar shell">
-      <a href="#beyond" class="motto"><span lang="zh-Hant">無限進步</span><span>Infinite Progress <i>—</i> MediaStorm</span></a>
-      <div class="picker" role="group" aria-label="Landscapes" hidden>
-        <span class="counter" aria-live="polite" aria-atomic="true"><span class="sr" id="scene-label">First light, photographer on a mountain ridge. Landscape </span><b>01</b><span class="track"></span><span class="sr">of</span>03</span>
-        <button type="button" aria-label="Previous landscape"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
-        <button type="button" aria-label="Next landscape"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
-      </div>
-    </div>
-  </header>
-  <main>
-    <section id="about" aria-labelledby="about-title">
-      <div class="wrap">
-        <h2 id="about-title">About me</h2>
-        <div class="bio">
-          <p class="lead">I began my studies at CUHK in Mechanical and Automation Engineering (MAEG) and switched to Information Engineering (IE) at the start of my third year.</p>
-          <div class="bio-notes">
-            <p>I’m now a final-year undergraduate in Prof. Hongliang Ren’s group. My research in medical robotics focuses on how robots follow language instructions and sense contact.</p>
-            <div>
-              <p>At CoRL 2026, our team invited visitors to steer the robot by hand and then watch it navigate on its own.</p>
-              <a class="line-link" href="https://2026.corl.org/program/demos">EndoNav · CoRL Demo 6 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-<section id="research" aria-labelledby="research-title">
-  <div class="research-inner">
-    <div class="research-head">
-      <h2 id="research-title">Research <time datetime="2026">2026</time></h2>
-      <div class="research-filters" role="group" aria-label="Filter research" hidden>
-        <button type="button" data-show="all" aria-pressed="true" aria-controls="research-list">All</button>
-        <button type="button" data-show="paper" aria-pressed="false" aria-controls="research-list">Papers</button>
-        <button type="button" data-show="corl" aria-pressed="false" aria-controls="research-list">CoRL</button>
-        <button type="button" data-show="dataset" aria-pressed="false" aria-controls="research-list">Dataset</button>
-      </div>
-      <span class="research-status" role="status" aria-atomic="true"></span>
-    </div>
-    <div id="research-list">
-      <article data-kind="paper">
-        <div class="research-meta">Preprint<span>Co-first author</span></div>
-        <div class="research-work">
-          <h3>EndoLIFT</h3>
-          <p>The robot follows a language cue to advance or withdraw, even when the camera view stays the same.</p>
-        </div>
-        <a href="https://arxiv.org/abs/2608.20478" aria-label="arXiv preprint for EndoLIFT">arXiv<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      </article>
-      <article data-kind="paper corl">
-        <div class="research-meta">CoRL 2026 Workshop<span>Co-first author</span></div>
-        <div class="research-work">
-          <h3>Where Predictive Models Belong in Airway Navigation</h3>
-          <p>In this non-archival position paper, we propose using predictions to check whether a maneuver worked.</p>
-        </div>
-        <a href="https://openreview.net/forum?id=T3yVXTKrFF" aria-label="OpenReview paper on airway navigation at the Do Robots Need World Models? workshop">OpenReview<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      </article>
-      <article data-kind="paper">
-        <div class="research-meta">Preprint<span>Co-author</span></div>
-        <div class="research-work">
-          <h3>EndoVLA-OOV</h3>
-          <p>A short description and earlier images guide the endoscope back to a target outside its field of view.</p>
-        </div>
-        <a href="https://arxiv.org/abs/2610.24747" aria-label="arXiv preprint for EndoVLA-OOV">arXiv<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      </article>
-      <article data-kind="paper">
-        <div class="research-meta">Preprint<span>Co-author</span></div>
-        <div class="research-work">
-          <h3>EndoRSI</h3>
-          <p>We use failed trials on a real robot and human feedback to refine the endoscope’s control policy.</p>
-        </div>
-        <a href="https://arxiv.org/abs/2610.13376" aria-label="arXiv preprint for EndoRSI">arXiv<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      </article>
-      <article data-kind="paper corl">
-        <div class="research-meta">CoRL 2026 Workshop<span>Co-author</span></div>
-        <div class="research-work">
-          <h3>EICARL</h3>
-          <p>In a narrow passage, the robot limits repeated attempts and decides when to hand control back to a person.</p>
-        </div>
-        <a href="https://openreview.net/forum?id=WQSL6LbIMo" aria-label="OpenReview paper on EICARL at the Oops, I Erred workshop">OpenReview<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      </article>
-      <article data-kind="corl">
-        <div class="research-meta">CoRL 2026 Demo<span>Demo co-author</span></div>
-        <div class="research-work">
-          <h3>EndoNav</h3>
-          <p>Visitors compared manual and autonomous steering. Related work with EndoVLA and EndoWAM explores language-guided tracking and predictive navigation.</p>
-        </div>
-        <a href="https://2026.corl.org/program/demos" aria-label="Demo 6, EndoNav, in the CoRL program">Demo 6<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      </article>
-      <article data-kind="dataset">
-        <div class="research-meta">Dataset<span>Co-author</span></div>
-        <div class="research-work">
-          <h3>endotactile</h3>
-          <p>We paired endoscopic RGB video with force measurements across 250 episodes for the Open-X-Tactile dataset.</p>
-        </div>
-        <a href="https://huggingface.co/datasets/kitRPAI/endotactile" aria-label="Hugging Face dataset for endotactile">Hugging Face<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      </article>
-    </div>
-  </div>
-</section>
-    <section id="experience" aria-labelledby="experience-title">
-      <div class="wrap history">
-        <h2 id="experience-title">Experience</h2>
-        <div class="roles">
-          <article>
-            <div>Sep 2025 – Present</div>
-            <h3>Medical robotics research</h3>
-            <p class="org">The Chinese University of Hong Kong</p>
-            <p>For our robotic endoscopy platform, I redesigned a handheld unit with two direct-drive motors and built a flywheel feed mechanism and a direct-drive gripper. I’m now reproducing a vision-based tactile sensor to study how the instrument makes contact.</p>
-          </article>
-          <article>
-            <div>Jun – Aug 2026</div>
-            <h3>Robotics R&amp;D intern</h3>
-            <p class="org">BOZ Bionic Robotics · Shenzhen</p>
-            <p>I led the mechanical design of two generations of robotic necks. The first kept angular error within 0.5°. The second used a compact differential linkage for pitch, roll and yaw.</p>
-          </article>
-          <article>
-            <div>Jul – Aug 2025</div>
-            <h3>IT engineering intern</h3>
-            <p class="org">Jabil Circuit · Wuxi</p>
-            <p>I wrote SQL queries for Azure databases, tested APIs and deployed a log search tool on Linux.</p>
-          </article>
-          <article>
-            <div>Aug 2023 – Jul 2025</div>
-            <h3>Robotics team member</h3>
-            <p class="org">Wonder Seed · CUHK</p>
-            <p>I designed a throwing mechanism and a jumping chassis that could carry 25 kg. In 2024, we won Hong Kong Robocon and took the Grand Prix and Best Design Award at ABU Robocon.</p>
-          </article>
-          <article>
-            <div>Aug 2023 – Aug 2027 (expected)</div>
-            <h3>BEng in Information Engineering</h3>
-            <p class="org">The Chinese University of Hong Kong</p>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section id="beyond" aria-labelledby="beyond-title">
-      <img class="last-scene" src="assets/summit.webp" loading="lazy" alt="">
-      <div class="wrap">
-        <h2 id="beyond-title">Beyond the lab</h2>
-        <p>I love watching the light move across a mountainside. In MediaStorm’s films, a whole morning can unfold in a few seconds.</p>
-        <button id="watch" type="button" aria-haspopup="dialog" hidden>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4a1 1 0 0 1 1.5-.86l14 8a1 1 0 0 1 0 1.72l-14 8A1 1 0 0 1 6 20Z"/></svg>
-          Play MediaStorm’s showreel
-        </button>
-        <dialog id="film" aria-labelledby="film-title">
-          <div class="film-bar">
-            <h3 id="film-title">MediaStorm · 2023–24 showreel</h3>
-            <button id="close-film" autofocus type="button" aria-label="Close video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
-          </div>
-          <div class="screen">
-            <div class="film-status"><p role="status"></p><button type="button" hidden>Try again</button></div>
-          </div>
-        </dialog>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <span>Siu Hing Lui</span>
-      <small>AI-generated landscapes. Film by MediaStorm.</small>
-      <a href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a>
-    </div>
-  </footer>
+  <p>Siu Hing Lui’s homepage has moved to <a href="https://siuhinglui.github.io/">siuhinglui.github.io</a>.</p>
 </body>
 </html>
